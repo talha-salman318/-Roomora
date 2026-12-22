@@ -22,3 +22,7 @@ Roomora makes it easier to visualize and experiment with room designs through an
 ---
 
 **Website:** https://roomora318.vercel.app/
+
+## Project Preview
+
+![Roomora Homepage](9.png)
